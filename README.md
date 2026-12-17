@@ -62,6 +62,6 @@ npx mcp-token-guard ./data.json --max-tokens 4000 --output ./clean-data.json
 
 ## 👨‍💻 Author
 Built by **Bhooshan Pandre** — Software Developer (Angular, Ionic, TypeScript, AI Agents)
-- Portfolio: `https://web.app`
+- Portfolio: `https://bhooshan-pandre.web.app/`
 - GitHub: `https://github.com/bhooshanquadralyst`
-- LinkedIn: `https://linkedin.com`
+- LinkedIn: `https://www.linkedin.com/in/bhooshan-pandre-10793b237/`
