@@ -1,6 +1,6 @@
 {
   "name": "mcp-token-guard",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Zero-dependency token budget guard, JSON/log compressor, and cost estimator for MCP servers, AI Agents, and LLM contexts.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
