@@ -1,0 +1,35 @@
+{
+  "name": "mcp-token-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency token budget guard, JSON/log compressor, and cost estimator for MCP servers, AI Agents, and LLM contexts.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-token-guard": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "llm",
+    "tokens",
+    "context-window",
+    "token-counter",
+    "json-compressor",
+    "vercel-ai-sdk",
+    "cursor",
+    "claude"
+  ],
+  "author": "Bhooshan Pandre <bhooshanpandre200@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
